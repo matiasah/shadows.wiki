@@ -1,1 +1,23 @@
 # The 'Body' Object
+## Functions
+<b>Body</b> Body = Shadows.CreateBody(<b>World</b> World)<br>
+<b>Description:</b> Creates a body.
+
+## Methods
+<b>Body</b>:SetPhysics(<i>PhysicsBody</i> Body)<br>
+<b>Description:</b> Associates a body with a physics body.
+
+<b>Body</b>:SetAngle(<i>number</i> Angle)<br>
+<b>Description:</b> Changes the angle of the body.
+
+<i>number</i> Angle = <b>Body</b>:GetAngle()<br>
+<b>Description:</b> Gets the angles of the body.
+
+<b>Body</b>:SetPosition(<i>number</i> x, <i>number</i> y, <i>number</i> z)<br>
+<b>Description:</b> Sets the position of the body.
+
+<i>number</i> x, <i>number</i> y, <i>number</i> z = <b>Body</b>:GetPosition()<br>
+<b>Description:</b> Gets the position of the body.
+
+<b>Body</b>:Remove()<br>
+<b>Description:</b> Removes a body.
