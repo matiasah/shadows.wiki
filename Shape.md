@@ -25,3 +25,8 @@
 <b>Description:</b> Gets the position of the circle shape.
 
 ### For 'PolygonShape'
+<b>PolygonShape</b>:SetVertices(...)<br>
+<b>Description:</b> Changes the vertices of the polygon shape.
+
+<i>table</i> Vertices = <b>PolygonShape</b>:GetVertices()<br>
+<b>Description:</b> Gets the vertices of the polygon shape.
