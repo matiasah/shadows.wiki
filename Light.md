@@ -13,3 +13,21 @@ Light = Shadows.CreateStar(<i>World</i> World, <i>number</i> Radius)<br>
 
 <i>number</i> x, <i>number</i> y, <i>number</i> z = <b>Light</b>:GetPosition()<br>
 <b>Description:</b> Gets the position of the light.
+
+<b>Light</b>:SetColor(<i>number</i> R, <i>number</i> G, <i>number</i> B)<br>
+<b>Description:</b> Changes the color of the light.
+
+<i>number</i> R, <i>number</i> G, <i>number</i> B = <b>Light</b>:GetColor()<br>
+<b>Description:</b> Gets the color of the light.
+
+<b>Light</b>:SetImage(<i>Image</i> Image)<br>
+<b>Description:</b> Uses a custom image as light.
+
+<i>Image</i> Image = <b>Light</b>:GetImage()<br>
+<b>Description:</b> Gets the custom image of the light.
+
+<b>Light</b>:SetRadius(<i>number</i> Radius)<br>
+<b>Description:</b> Changes the radius of the light.
+
+<b>Light</b>:Remove()<br>
+<b>Description:</b> Removes the light.
