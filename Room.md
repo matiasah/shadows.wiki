@@ -36,3 +36,16 @@
 
 <b>PolygonRoom</b>:SetVertices(...)<br>
 <b>Description:</b> Changes the vertices of the room.
+
+### For 'RectangleRoom'
+<b>RectangleRoom</b>:SetDimensions(<i>number</i> Width, <i>number</i> Height)<br>
+<b>Description:</b> Changes the size of the room.
+
+<i>number</i> Width, <i>number</i> Height = <b>RectangleRoom</b>:GetDimensions()<br>
+<b>Description:</b> Gets the size of the room.
+
+<i>number</i> Width = <b>RectangleRoom</b>:GetWidth()<br>
+<b>Description:</b> Gets the width of the room.
+
+<i>number</i> Height = <b>RectangleRoom</b>:GetHeight()<br>
+<b>Description:</b> Gets the height of the room.
