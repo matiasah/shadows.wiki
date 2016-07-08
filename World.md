@@ -1,4 +1,4 @@
-# The 'World' object
+# The 'World' Object
 ## Functions
 <b>World</b> World = Shadows.CreateWorld(<i>number</i> Width, <i>number</i> Height)<br>
 <b>Description:</b> Creates a light world.
