@@ -7,3 +7,8 @@
 <b>Description:</b> Creates a polygon shape.
 
 ## Methods
+### For 'Shape'
+<b>Shape</b>:Remove()
+<b>Description:</b> Removes a shape.
+### For 'CircleShape'
+### For 'PolygonShape'
