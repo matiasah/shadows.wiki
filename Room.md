@@ -10,3 +10,12 @@
 <b>Description:</b> Creates a rectangular room.
 
 ## Methods
+### For 'Room'
+<b>Room</b>:SetColor(<i>number</i> R, <i>number</i> G, <i>number</i> B, <i>number</i> A)<br>
+<b>Description:</b> Changes the colors of the room.
+
+<i>number</i> R, <i>number</i> G, <i>number</i> B, <i>number</i> A = <b>Room</b>:GetColor()<br>
+<b>Description:</b> Gets the colors of the room.
+
+<b>Room</b>:Remove()<br>
+<b>Description:</b> Removes the room.
