@@ -1,4 +1,3 @@
-# Simple setup
 ```lua
 local Shadows = require("shadows")
 local LightWorld = Shadows.CreateWorld(5000, 5000) -- 5000x5000 light world size
