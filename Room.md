@@ -26,3 +26,13 @@
 
 <i>number</i> Radius = <b>CircleRoom</b>:GetRadius()<br>
 <b>Description:</b> Gets the radius of the room.
+
+### For 'PolygonRoom'
+<i>table</i> Vertices = <b>PolygonRoom</b>:GetWorldVertices()<br>
+<b>Description:</b> Gets the world vertices of the room.
+
+<i>table</i> Vertices = <b>PolygonRoom</b>:GetVertices()<br>
+<b>Description:</b> Gets the vertices of the room.
+
+<b>PolygonRoom</b>:SetVertices(...)<br>
+<b>Description:</b> Changes the vertices of the room.
