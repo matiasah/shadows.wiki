@@ -1,7 +1,9 @@
-# The 'Light' object
+# The 'Light' Object
+## Functions
 Light = Shadows.CreateLight(<i>World</i> World, <i>number</i> Radius)<br>
 Light = Shadows.CreateStar(<i>World</i> World, <i>number</i> Radius)<br>
-# Methods
+
+## Methods
 <b>Light</b>:SetAngle(<i>number</i> Angle)<br>
 <b>Description:</b> Changes the angle of the light.
 
