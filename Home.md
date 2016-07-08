@@ -1,1 +1,10 @@
-Welcome to the shadows wiki!
+# Introduction
+This is my dynamic shadows & lights library for löve, it uses the MIT license so you can use it for almost any project.
+
+# Features
+* Using canvases to optimize the drawing process
+
+# [[Setup]]
+
+# Classes
+### [[World]]
