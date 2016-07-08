@@ -19,3 +19,10 @@
 
 <b>Room</b>:Remove()<br>
 <b>Description:</b> Removes the room.
+
+### For 'CircleRoom'
+<b>CircleRoom</b>:SetRadius(<i>number</i> Radius)<br>
+<b>Description:</b> Changes the radius of the room.
+
+<i>number</i> Radius = <b>CircleRoom</b>:GetRadius()<br>
+<b>Description:</b> Gets the radius of the room.
