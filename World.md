@@ -1,6 +1,7 @@
 # The 'World' object
-## Globals
-Shadows.CreateWorld(Width, Height)<br>
+## Functions
+<b>World</b> World = Shadows.CreateWorld(<i>number</i> Width, <i>number</i> Height)<br>
+
 ## Methods
 <b>World</b>:draw(<i>number</i> x, <i>number</i> y)<br>
 <b>Description:</b> Draws the light world<br>
