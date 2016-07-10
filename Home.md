@@ -33,4 +33,4 @@ end
 
 # Demonstrations
 #### [[Love Physics|love.physics Demonstration]]
-#### [[Standard|Regular Demonstration]]
+#### [[Standard|Standard Demonstration]]
