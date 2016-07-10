@@ -4,6 +4,7 @@ This is my dynamic shadows & lights library for löve, it uses the MIT license s
 
 # Features
 * Using canvases to optimize the drawing process
+* Using bloor/bloom/aberration shaders
 
 # [[Setup]]
 
