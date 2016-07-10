@@ -5,6 +5,10 @@ This is my dynamic shadows & lights library for löve, it uses the MIT license s
 # Features
 * Using canvases to optimize the drawing process
 * Using bloor/bloom/aberration shaders
+* Top view 3D shadows (the casted shadow is generated according to the altitude of the light and the body)
+* Polygon & Circle shapes
+* Stars (just other lights)
+* Rooms (dark sectors which stars cannot cover)
 
 # Quick Setup & Example
 ```lua
