@@ -30,3 +30,7 @@ end
 #### [[Light]]
 #### [[Room]]
 #### [[Shape]]
+
+# Demonstrations
+#### [[Love Physics|love.physics Demonstration]]
+#### [[Standard|Regular Demonstration]]
