@@ -7,4 +7,8 @@ This is my dynamic shadows & lights library for löve, it uses the MIT license s
 # [[Setup]]
 
 # Classes
-### [[World]]
+#### [[World]]
+#### [[Body]]
+#### [[Light]]
+#### [[Room]]
+#### [[Shape]]
