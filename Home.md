@@ -6,7 +6,7 @@ This is my dynamic shadows & lights library for löve, it uses the MIT license s
 * Using canvases to optimize the drawing process
 * Using bloor/bloom/aberration shaders
 
-# Setup
+# Quick setup & example
 ```lua
 local Shadows = require("shadows")
 local LightWorld = Shadows.CreateWorld(5000, 5000) -- 5000x5000 light world size
