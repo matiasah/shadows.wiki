@@ -10,7 +10,10 @@ This is my dynamic shadows & lights library for löve, it uses the MIT license s
 * Stars (just other lights)
 * Rooms (dark sectors which stars cannot cover)
 
-# Quick Setup & Example
+# Installation
+Just drag the "shadows" folder inside your project folder (notice that the root of this repository is the shadows folder).
+
+# Usage Example
 ```lua
 local Shadows = require("shadows")
 local LightWorld = Shadows.CreateWorld(5000, 5000) -- 5000x5000 light world size
