@@ -7,7 +7,7 @@ This is my dynamic shadows & lights library for löve, it uses the MIT license s
 * Using bloor/bloom/aberration shaders
 * Top view 3D shadows (the casted shadow is generated according to the altitude of the light and the body)
 * Polygon & Circle shapes
-* Stars (just other lights)
+* Stars (lights unable to cover rooms)
 * Rooms (dark sectors which stars cannot cover)
 
 # Installation
