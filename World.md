@@ -4,7 +4,7 @@
 <b>Description:</b> Creates a light world.
 
 ## Methods
-<b>World</b>:draw(<i>number</i> x, <i>number</i> y)<br>
+<b>World</b>:draw()<br>
 <b>Description:</b> Draws the light world<br>
 
 <b>World</b>:update()<br>
@@ -18,6 +18,12 @@
 
 <b>World</b>:SetColor(<i>number</i> R, <i>number</i> G, <i>number</i> B)<br>
 <b>Description:</b> Changes the ambient color of the world.
+
+<b>World</b>:SetPosition(<i>number</i> x, <i>number</i> y)<br>
+<b>Description:</b> Sets the position of the camera on the light world.
+
+<i>number</i> x, <i>number</i> y = <b>World</b>:GetPosition()<br>
+<b>Description:</b> Gets the actual position of the camera on the light world.
 
 <i>number</i> R, <i>number</i> G, <i>number</i> B = <b>World</b>:GetColor()<br>
 <b>Description:</b> Gets the ambient color of the world.
