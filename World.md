@@ -13,7 +13,7 @@
 <b>World</b>:SetPhysics(<i>PhysicsWorld</i> World)<br>
 <b>Description:</b> Associates a light world with a physics world, so that the objects are updated directly from it. It uses a lot of CPU so it's suggested to avoid using this functionality.
 
-<i>PhysicsWorld</i> World = <b>World</b>:GetPhysics()<br>
+[PhysicsWorld](http://www.love2d.org/wiki/World) World = <b>World</b>:GetPhysics()<br>
 <b>Description:</b> Gets the physics world associated to the light world.
 
 <b>World</b>:SetColor(<i>number</i> R, <i>number</i> G, <i>number</i> B)<br>
