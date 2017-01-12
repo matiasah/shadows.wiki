@@ -3,7 +3,7 @@
 <b>CircleRoom</b> Room = Shadows.CreateCircleRoom(<b>World</b> World, <i>number</i> x, <i>number</i> y, <i>number</i> Radius)<br>
 <b>Description:</b> Creates a circular room.
 
-<b>PolygonRoom</b> Room = Shadows.CreatePolygonRoom(<b>World</b> World, <i>number</i> x, <i>number</i> x, ...)<br>
+<b>PolygonRoom</b> Room = Shadows.CreatePolygonRoom(<b>World</b> World, <i>number</i> x, <i>number</i> x, <i>number</i> Vertices)<br>
 <b>Description:</b> Creates a polygon room. The '...' arguments are the vertices of the polygon, local to it's coordinates.
 
 <b>RectangleRoom</b> Room = Shadows.CreateRectangleRoom(<b>World</b> World, <i>number</i> x, <i>number</i> y, <i>number</i> Width, <i>number</i> Height)<br>
@@ -11,6 +11,23 @@
 
 ## Methods
 ### For 'Room'
+<b>Room</b>:Update()<br>
+<b>Description:</b> Updates the room. (This method is automatically called internally)
+
+<i>number</i> x, <i>number</i> y = <b>Room</b>:GetPosition()<br>
+<b>Description:</b> Gets the position of the room.
+
+<b>Room</b>:SetPosition(<i>number</i> x, <i>number</i> y)<br>
+<b>Description:</b> Changes the position of the room.
+
+<i>number</i> x, <i>number</i> y = <b>Room</b>:GetLocalPosition()<br>
+<b>Description:</b> Gets the local position of the room.
+
+<b>Room</b>:SetLocalPosition(<i>number</i> x, <i>number</i> y)<br>
+
+<b>Room</b>:SetRotation(<i>number</i> rotation)<br>
+<b>Description:</b> Changes the rotation of the room.
+
 <b>Room</b>:SetColor(<i>number</i> R, <i>number</i> G, <i>number</i> B, <i>number</i> A)<br>
 <b>Description:</b> Changes the colors of the room.
 
