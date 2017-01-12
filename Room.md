@@ -24,9 +24,19 @@
 <b>Description:</b> Gets the local position of the room.
 
 <b>Room</b>:SetLocalPosition(<i>number</i> x, <i>number</i> y)<br>
+<b>Description:</b> Sets the local position of the room.
+
+<i>number</i> rotation = <b>Room</b>:GetRotation()<br>
+<b>Description:</b> Gets the rotation of the room.
 
 <b>Room</b>:SetRotation(<i>number</i> rotation)<br>
 <b>Description:</b> Changes the rotation of the room.
+
+<i>number</i> rotation = <b>Room</b>:GetLocalRotation()<br>
+<b>Description:</b> Gets the local rotation of the room.
+
+<b>Room</b>:SetLocalRotation(<i>number</i> rotation)<br>
+<b>Description:</b> Sets the local rotation of the room.
 
 <b>Room</b>:SetColor(<i>number</i> R, <i>number</i> G, <i>number</i> B, <i>number</i> A)<br>
 <b>Description:</b> Changes the colors of the room.
