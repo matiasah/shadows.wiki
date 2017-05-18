@@ -1,9 +1,15 @@
 # The 'Shape' Object
+## Importing
+```lua
+local CircleShadow = require("shadows.ShadowShapes.CircleShadow")
+local PolygonShadow = require("shadows.ShadowShapes.PolygonShadow")
+```
+
 ## Functions
-<b>CircleShape</b> = Shadows.CreateCircle(<b>Body</b> Body, <i>number</i> x, <i>number</i> y, <i>number</i> Radius)<br>
+<b>CircleShadow</b> = CircleShadow:new(<b>Body</b> Body, <i>number</i> x, <i>number</i> y, <i>number</i> Radius)<br>
 <b>Description:</b> Creates a circle shape.
 
-<b>PolygonShape</b> = Shadows.CreatePolygon(<b>Body</b> Body, ...)<br>
+<b>PolygonShadow</b> = PolygonShadow:new(<b>Body</b> Body, ...)<br>
 <b>Description:</b> Creates a polygon shape.
 
 ## Methods
@@ -11,22 +17,22 @@
 <b>Shape</b>:Remove()<br>
 <b>Description:</b> Removes a shape.
 
-### For 'CircleShape'
-<b>CircleShape</b>:SetRadius(<i>number</i> Radius)<br>
+### For 'CircleShadow'
+<b>CircleShadow</b>:SetRadius(<i>number</i> Radius)<br>
 <b>Description:</b> Changes the radius of a circle shape.
 
-<i>number</i> Radius = <b>CircleShape</b>:GetRadius()<br>
+<i>number</i> Radius = <b>CircleShadow</b>:GetRadius()<br>
 <b>Description:</b> Gets the radius of a circle shape.
 
-<b>CircleShape</b>:SetPosition(<i>number</i> x, <i>number</i> y)<br>
+<b>CircleShadow</b>:SetPosition(<i>number</i> x, <i>number</i> y)<br>
 <b>Description:</b> Changes the position of the circle shape.
 
-<i>number</i> x, <i>number</i> y = <b>CircleShape</b>:GetPosition()<br>
+<i>number</i> x, <i>number</i> y = <b>CircleShadow</b>:GetPosition()<br>
 <b>Description:</b> Gets the position of the circle shape.
 
-### For 'PolygonShape'
-<b>PolygonShape</b>:SetVertices(...)<br>
+### For 'PolygonShadow'
+<b>PolygonShadow</b>:SetVertices(...)<br>
 <b>Description:</b> Changes the vertices of the polygon shape.
 
-<i>table</i> Vertices = <b>PolygonShape</b>:GetVertices()<br>
+<i>table</i> Vertices = <b>PolygonShadow</b>:GetVertices()<br>
 <b>Description:</b> Gets the vertices of the polygon shape.
