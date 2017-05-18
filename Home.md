@@ -31,7 +31,7 @@ end
 ```
 
 # Classes
-#### [[World]]
+#### [[LightWorld]]
 #### [[Body]]
 #### [[Light]]
 #### [[Room]]
