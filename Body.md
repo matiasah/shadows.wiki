@@ -7,6 +7,10 @@ local Body = require("shadows.Body")
 ## Functions
 <b>Body</b> Body = <b>Body</b>:new(<b>World</b> World)<br>
 <b>Description:</b> Creates a body.
+```lua
+local World = World:new()		-- Create a new world
+local newBody = Body:new(World)		-- Add a body to this world
+```
 
 ## Methods
 <b>Body</b>:SetPhysics(<i>PhysicsBody</i> Body)<br>
