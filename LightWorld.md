@@ -20,7 +20,7 @@ local newLightWorld = LightWorld:new()
 <b>LightWorld</b>:SetPhysics(<i>PhysicsWorld</i> World)<br>
 <b>Description:</b> Associates a light world with a physics world, so that the objects are updated directly from it. It uses a lot of CPU so it's suggested to avoid using this functionality.
 
-[PhysicsWorld](http://www.love2d.org/wiki/World) World = <b>World</b>:GetPhysics()<br>
+[PhysicsWorld](http://www.love2d.org/wiki/World) World = <b>LightWorld</b>:GetPhysics()<br>
 <b>Description:</b> Gets the physics world associated to the light world.
 
 <b>LightWorld</b>:SetColor(<i>number</i> R, <i>number</i> G, <i>number</i> B)<br>
