@@ -1,4 +1,4 @@
-# Functions
+## Functions
 <b>CircleRoom</b> Room = Shadows.CreateCircleRoom(<b>World</b> World, <i>number</i> x, <i>number</i> y, <i>number</i> Radius)<br>
 <b>Description:</b> Creates a circular room.
 
@@ -8,8 +8,8 @@
 <b>RectangleRoom</b> Room = Shadows.CreateRectangleRoom(<b>World</b> World, <i>number</i> x, <i>number</i> y, <i>number</i> Width, <i>number</i> Height)<br>
 <b>Description:</b> Creates a rectangular room.
 
-# Methods
-## For 'Room'
+## Methods
+### For 'Room'
 <b>Room</b>:Update()<br>
 <b>Description:</b> Updates the room. (This method is automatically called internally)
 
@@ -46,14 +46,14 @@
 <b>Room</b>:Remove()<br>
 <b>Description:</b> Removes the room.
 
-## For 'CircleRoom'
+### For 'CircleRoom'
 <b>CircleRoom</b>:SetRadius(<i>number</i> Radius)<br>
 <b>Description:</b> Changes the radius of the room.
 
 <i>number</i> Radius = <b>CircleRoom</b>:GetRadius()<br>
 <b>Description:</b> Gets the radius of the room.
 
-## For 'PolygonRoom'
+### For 'PolygonRoom'
 <i>table</i> Vertices = <b>PolygonRoom</b>:GetWorldVertices()<br>
 <b>Description:</b> Gets the world vertices of the room.
 
@@ -63,7 +63,7 @@
 <b>PolygonRoom</b>:SetVertices(...)<br>
 <b>Description:</b> Changes the vertices of the room.
 
-## For 'RectangleRoom'
+### For 'RectangleRoom'
 <b>RectangleRoom</b>:SetDimensions(<i>number</i> Width, <i>number</i> Height)<br>
 <b>Description:</b> Changes the size of the room.
 
