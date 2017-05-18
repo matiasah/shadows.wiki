@@ -17,7 +17,7 @@ local newLightWorld = LightWorld:new()
 <b>LightWorld</b>:update()<br>
 <b>Description:</b> Updates the world.
 
-<b>LightWorld</b>:SetPhysics(<i>PhysicsWorld</i> World)<br>
+<b>LightWorld</b>:SetPhysics([PhysicsWorld](http://www.love2d.org/wiki/World) World)<br>
 <b>Description:</b> Associates a light world with a physics world, so that the objects are updated directly from it. It uses a lot of CPU so it's suggested to avoid using this functionality.
 
 [PhysicsWorld](http://www.love2d.org/wiki/World) World = <b>LightWorld</b>:GetPhysics()<br>
