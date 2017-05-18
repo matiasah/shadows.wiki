@@ -18,14 +18,15 @@ Just drag the "shadows" folder inside your project folder (notice that the root 
 # Usage Example
 ```lua
 local Shadows = require("shadows")
-local LightWorld = Shadows.CreateWorld(5000, 5000) -- 5000x5000 light world size
+local LightWorld = require("shadows.LightWorld")
+local newLightWorld = LightWorld:new()
 
 function love.draw()
-	LightWorld:draw(0, 0)
+	newLightWorld:draw(0, 0)
 end
 
 function love.update()
-	LightWorld:update()
+	newLightWorld:update()
 end
 ```
 
