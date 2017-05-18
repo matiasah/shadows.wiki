@@ -13,7 +13,7 @@ local PolygonShadow = require("shadows.ShadowShapes.PolygonShadow")
 <b>Description:</b> Creates a polygon shape.
 ```lua
 local newCircleShadow = CircleShadow:new(Body, 0, 0, 64)
-local newPolygonhadow = PolygonShadow:new(Body, {0, 0, 10, 0, 10, 10, 0, 10})
+local newPolygonhadow = PolygonShadow:new(Body, 0, 0, 10, 0, 10, 10, 0, 10)
 ```
 
 ## Methods
