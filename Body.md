@@ -1,6 +1,11 @@
 # The 'Body' Object
+## Importing
+´´´lua
+local Body = require("shadows.Body")
+´´´
+
 ## Functions
-<b>Body</b> Body = Shadows.CreateBody(<b>World</b> World)<br>
+<b>Body</b> Body = <b>Body</b>:new(<b>World</b> World)<br>
 <b>Description:</b> Creates a body.
 
 ## Methods
