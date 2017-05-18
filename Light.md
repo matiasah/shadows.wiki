@@ -1,7 +1,18 @@
 # The 'Light' Object
+## Importing
+```lua
+local Light = require("shadows.Light")
+local Star = require("shadows.Star")
+```
+
 ## Functions
-Light = Shadows.CreateLight(<b>World</b> World, <i>number</i> Radius)<br>
-Light = Shadows.CreateStar(<b>World</b> World, <i>number</i> Radius)<br>
+Light = Light:new(<b>World</b> World, <i>number</i> Radius)<br>
+Light = Star:new(<b>World</b> World, <i>number</i> Radius)<br>
+```lua
+local newWorld = World:new()
+local newLight = Light:new(newWorld, 300)
+local newStart = Star:new(newWorld, 5000)
+```
 
 ## Methods
 <b>Light</b>:SetAngle(<i>number</i> Angle)<br>
