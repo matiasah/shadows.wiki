@@ -1,3 +1,9 @@
+## Importing
+```lua
+local CircleRoom = require("shadows.Room.CircleRoom")
+local RectangleRoom = require("shadows.Room.RectangleRoom")
+local PolygonRoom = require("shadows.Room.PolygonRoom")
+```
 ## Functions
 <b>CircleRoom</b> Room = Shadows.CreateCircleRoom(<b>World</b> World, <i>number</i> x, <i>number</i> y, <i>number</i> Radius)<br>
 <b>Description:</b> Creates a circular room.
