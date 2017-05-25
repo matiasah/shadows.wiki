@@ -1,7 +1,7 @@
 # Introduction
 This is my dynamic shadows & lights library for löve, it uses the MIT license so you can use it for almost any project.
 ![](http://i.imgur.com/DDRwRyL.png)
-![](http://i.imgur.com/BJDKy8m.png)
+![](http://i.imgur.com/XEgzypQ.png)
 ![](http://i.imgur.com/oA9Z7ir.png)
 
 # Features
