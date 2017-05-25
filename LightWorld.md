@@ -29,7 +29,7 @@ local newLightWorld = LightWorld:new()
 <b>LightWorld</b>:SetPosition(<i>number</i> x, <i>number</i> y, <i>number</i> z)<br>
 <b>Description:</b> Sets the position of the camera on the light world, the 'Z' parameter is for scaling.
 
-<i>number</i> x, <i>number</i> y = <b>LightWorld</b>:GetPosition()<br>
+<i>number</i> x, <i>number</i> y, <i>number</i> z = <b>LightWorld</b>:GetPosition()<br>
 <b>Description:</b> Gets the actual position of the camera on the light world.
 
 <i>number</i> R, <i>number</i> G, <i>number</i> B = <b>LightWorld</b>:GetColor()<br>
