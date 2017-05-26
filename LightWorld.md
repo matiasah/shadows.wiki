@@ -11,10 +11,10 @@ local newLightWorld = LightWorld:new()
 ```
 
 ## Methods
-<b>LightWorld</b>:draw()<br>
+<b>LightWorld</b>:Draw()<br>
 <b>Description:</b> Draws the light world<br>
 
-<b>LightWorld</b>:update()<br>
+<b>LightWorld</b>:Update()<br>
 <b>Description:</b> Updates the world.
 
 <b>LightWorld</b>:SetPhysics([PhysicsWorld](http://www.love2d.org/wiki/World) World)<br>
