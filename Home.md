@@ -36,6 +36,7 @@ end
 #### [[Light]]
 #### [[Room]]
 #### [[Shape]]
+#### [[NormalMap]]
 
 # Demonstrations
 #### [[Love Physics|love.physics Demonstration]]
