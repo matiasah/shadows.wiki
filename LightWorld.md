@@ -37,3 +37,13 @@ local newLightWorld = LightWorld:new()
 
 <b>LightWorld</b>:Resize(<i>number</i> Width, <i>number</i> Height)<br>
 <b>Description:</b> Resizes the light world to fit a custom window size.
+
+<b>LightWorld</b>:ForceUpdate()<br>
+<b>Description:</b> Forces the world to update the shadows.
+
+## Callbacks
+<b>LightWorld</b>:DrawShadows([Light](https://github.com/matiasah/shadows/wiki/Light) Light)<br>
+<b>Description:</b> Called when the lights require to draw the custom shadow shapes on their canvas (i.e the shadow of a player).
+
+<b>LightWorld</b>:DrawSprites([Light](https://github.com/matiasah/shadows/wiki/Light) Light)<br>
+<b>Description:</b> Called when the lights require to draw the custom images to cover shadows (i.e. the body of a player covering his shadow).
