@@ -34,3 +34,6 @@ local newLightWorld = LightWorld:new()
 
 <i>number</i> R, <i>number</i> G, <i>number</i> B = <b>LightWorld</b>:GetColor()<br>
 <b>Description:</b> Gets the ambient color of the world.
+
+<b>LightWorld</b>:Resize(<i>number</i> Width, <i>number</i> Height)<br>
+<b>Description:</b> Resizes the light world to fit a custom window size.
