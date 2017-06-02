@@ -26,3 +26,9 @@ local transform = Transform:new()
 
 <i>number</i> radians = <b>Transform</b>:GetLocalRadians()<br>
 <b>Description:</b> Returns the local rotation of the transform in radians.
+
+<b>Transform</b>:SetRotation(<i>number</i> Angle)<br>
+<b>Description:</b> Sets the world rotation of the transform in degrees (use carefully when parented).
+
+<b>Transform</b>:GetRotation(<i>number</i> SumRotation)<br>
+<b>Description:</b> Gets the world rotation of the transform + SumRotation in degrees.
