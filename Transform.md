@@ -30,5 +30,5 @@ local transform = Transform:new()
 <b>Transform</b>:SetRotation(<i>number</i> Angle)<br>
 <b>Description:</b> Sets the world rotation of the transform in degrees (use carefully when parented).
 
-<b>Transform</b>:GetRotation(<i>number</i> SumRotation)<br>
+<i>number</i> rotation = <b>Transform</b>:GetRotation(<i>number</i> SumRotation)<br>
 <b>Description:</b> Gets the world rotation of the transform + SumRotation in degrees.
