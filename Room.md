@@ -5,13 +5,13 @@ local RectangleRoom = require("shadows.Room.RectangleRoom")
 local PolygonRoom = require("shadows.Room.PolygonRoom")
 ```
 ## Functions
-<b>CircleRoom</b> Room = CircleRoom:new(<b>World</b> World, <i>number</i> x, <i>number</i> y, <i>number</i> Radius)<br>
+<b>CircleRoom</b> Room = CircleRoom:new([LightWorld](https://github.com/matiasah/shadows/wiki/LightWorld) World, <i>number</i> x, <i>number</i> y, <i>number</i> Radius)<br>
 <b>Description:</b> Creates a circular room.
 
-<b>PolygonRoom</b> Room = PolygonRoom:new(<b>World</b> World, <i>number</i> x, <i>number</i> x, <i>number</i> Vertices)<br>
+<b>PolygonRoom</b> Room = PolygonRoom:new([LightWorld](https://github.com/matiasah/shadows/wiki/LightWorld) World, <i>number</i> x, <i>number</i> x, <i>number</i> Vertices)<br>
 <b>Description:</b> Creates a polygon room. The '...' arguments are the vertices of the polygon, local to it's coordinates.
 
-<b>RectangleRoom</b> Room = RectangleRoom:new(<b>World</b> World, <i>number</i> x, <i>number</i> y, <i>number</i> Width, <i>number</i> Height)<br>
+<b>RectangleRoom</b> Room = RectangleRoom:new([LightWorld](https://github.com/matiasah/shadows/wiki/LightWorld) World, <i>number</i> x, <i>number</i> y, <i>number</i> Width, <i>number</i> Height)<br>
 <b>Description:</b> Creates a rectangular room.
 
 ## Methods
