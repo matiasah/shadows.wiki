@@ -45,5 +45,5 @@ local newStart = Star:new(newWorld, 5000)
 <b>Light</b>:Remove()<br>
 <b>Description:</b> Removes the light.
 
-(Transform)[https://github.com/matiasah/shadows/wiki/Transform] transform = <b>Light</b>:GetTransform()<br>
+[Transform](https://github.com/matiasah/shadows/wiki/Transform) transform = <b>Light</b>:GetTransform()<br>
 <b>Description:</b> Gets the transform associated with the light.
