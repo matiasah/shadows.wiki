@@ -1,36 +1,41 @@
 ```lua
 local Shadows = require("shadows")
+local LightWorld = require("shadows.LightWorld")
+local Light = require("shadows.Light")
+local Body = require("shadows.Body")
+local PolygonShadow = require("shadows.ShadowShapes.PolygonShadow")
+local CircleShadow = require("shadows.ShadowShapes.CircleShadow")
 
-local LightWorld = Shadows.CreateWorld(1000, 1000)
-local Light = Shadows.CreateLight(LightWorld, 300):SetColor(255, 255, 255, 255)
+newLightWorld = LightWorld:new()
+newLight = Light:new(newLightWorld, 300)
+newLight:SetColor(255, 255, 255, 255)
 
-Light:SetPosition(400, 400)
+newLight:SetPosition(400, 400)
 
-local Body = Shadows.CreateBody(LightWorld)
-Shadows.CreatePolygon(Body, -10, -10, 10, -10, 10, 10, -10, 10)
-Shadows.CreateCircle(Body, -30, -30, 16)
+newBody = Body:new(newLightWorld)
+newBody:SetPosition(300, 300)
+newBody:SetAngle(-15)
+PolygonShadow:new(newBody, -10, -10, 10, -10, 10, 10, -10, 10)
+CircleShadow:new(newBody, -30, -30, 16)
 
-Body:SetPosition(300, 300)
-Body:SetAngle(-15)
-
-local Body2 = Shadows.CreateBody(LightWorld)
-Shadows.CreatePolygon(Body2, -20, -20, 20, -20, 20, 20, -20, 20)
-
-Body2:SetPosition(350, 350)
+newBody2 = Body:new(newLightWorld)
+newBody2:SetPosition(350, 350)
+PolygonShape:new(newBody2, -20, -20, 20, -20, 20, 20, -20, 20)
 
 function love.draw()
 	love.graphics.setColor(255, 255, 255, 255)
 	love.graphics.rectangle("fill", 0, 0, love.graphics.getDimensions())
-	LightWorld:draw(0, 0)
+	newLightWorld:Draw()
 end
 
 function love.update()
 	local a = love.timer.getTime()
-	Light:SetPosition(love.mouse.getX(), love.mouse.getY(), 1.1)
-	LightWorld:update()
+	newLight:SetPosition(love.mouse.getX(), love.mouse.getY(), 1.1)
+	newLightWorld:Update()
 end
 
 function love.mousepressed()
-	Light = Shadows.CreateLight(LightWorld, 300):SetColor(math.random(0, 255), math.random(0, 255), math.random(0, 255), math.random(0, 255))
+	newLight = Light:new(LightWorld, 300)
+	newLight:SetColor(math.random(0, 255), math.random(0, 255), math.random(0, 255), math.random(0, 255))
 end
 ```
