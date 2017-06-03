@@ -32,14 +32,14 @@ end
 ```
 
 # Classes
-#### [[LightWorld]]
-#### [[Body]]
-#### [[Light]]
-#### [[Room]]
-#### [[Shape]]
-#### [[NormalMap]]
-#### [[Transform]]
-#### [[BodyTransform]]
+1. [[LightWorld]]
+2. [[Body]]
+3. [[Light]]
+4. [[Room]]
+5. [[Shape]]
+6. [[NormalMap]]
+7. [[Transform]]
+8. [[BodyTransform]]
 
 # Demonstrations
 1. The DEMO.love file
