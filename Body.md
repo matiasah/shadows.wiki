@@ -30,3 +30,6 @@ local newBody = Body:new(World)		-- Add a body to this world
 
 <b>Body</b>:Remove()<br>
 <b>Description:</b> Removes a body.
+
+[Transform](https://github.com/matiasah/shadows/wiki/Transform) transform = <b>Body</b>:GetTransform()<br>
+<b>Description:</b> Gets the transform associated with the body.
