@@ -42,5 +42,5 @@ end
 #### [[BodyTransform]]
 
 # Demonstrations
-#### [[Love Physics|love.physics Demonstration]]
-#### [[Standard|Standard Demonstration]]
+1. The DEMO.love file
+2. [[Standard|Standard Demonstration]]
