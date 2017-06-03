@@ -6,8 +6,8 @@ local Star = require("shadows.Star")
 ```
 
 ## Functions
-Light = Light:new([LightWorld](https://github.com/matiasah/shadows/wiki/LightWorld) World, <i>number</i> Radius)<br>
-Light = Star:new([LightWorld](https://github.com/matiasah/shadows/wiki/LightWorld) World, <i>number</i> Radius)<br>
+Light = <b>Light</b>:new([LightWorld](https://github.com/matiasah/shadows/wiki/LightWorld) World, <i>number</i> Radius)<br>
+Light = <b>Star</b>:new([LightWorld](https://github.com/matiasah/shadows/wiki/LightWorld) World, <i>number</i> Radius)<br>
 ```lua
 local newLightWorld = LightWorld:new()
 local newLight = Light:new(newLightWorld, 300)
