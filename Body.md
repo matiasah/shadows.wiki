@@ -13,8 +13,11 @@ local newBody = Body:new(World)		-- Add a body to this world
 ```
 
 ## Methods
-<b>Body</b>:SetPhysics(<i>PhysicsBody</i> Body)<br>
+<b>Body</b>:SetPhysics([Body](https://love2d.org/wiki/Body) Body)<br>
 <b>Description:</b> Associates a body with a physics body.
+
+[Body](https://love2d.org/wiki/Body) Body = <b>Body</b>:GetPhysics()<br>
+<b>Description</b> Returns the physics body associated with the body.
 
 <b>Body</b>:SetAngle(<i>number</i> Angle)<br>
 <b>Description:</b> Changes the angle of the body.
