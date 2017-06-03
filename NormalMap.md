@@ -16,3 +16,6 @@ local newNormalMap = NormalMap:new()
 
 <i>number</i> x, <i>number</i> y, <i>number</i> z = <b>NormalMap</b>:GetPosition()<br>
 <b>Description:</b> Gets the actual position of the camera on the light world.
+
+<b>NormalMap</b>:Remove()<br>
+<b>Description:</b> Removes the normal map.
