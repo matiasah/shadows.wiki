@@ -33,10 +33,10 @@ local newStart = Star:new(newLightWorld, 5000)
 <i>number</i> R, <i>number</i> G, <i>number</i> B = <b>Light</b>:GetColor()<br>
 <b>Description:</b> Gets the color of the light.
 
-<b>Light</b>:SetImage(<i>Image</i> Image)<br>
+<b>Light</b>:SetImage([Image](https://love2d.org/wiki/Image) Image)<br>
 <b>Description:</b> Uses a custom image as light.
 
-<i>Image</i> Image = <b>Light</b>:GetImage()<br>
+[Image](https://love2d.org/wiki/Image) Image = <b>Light</b>:GetImage()<br>
 <b>Description:</b> Gets the custom image of the light.
 
 <b>Light</b>:SetRadius(<i>number</i> Radius)<br>
