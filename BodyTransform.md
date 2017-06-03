@@ -16,3 +16,15 @@ local newBodyTransform = newLightWorld:TrackBody(Body)
 
 <i>boolean</i> DestroyAttachments = <b>BodyTransform</b>:GetDestroyAttachments()<br>
 <b>Description:</b> Gets the destroy attachments flag.
+
+<b>BodyTransform</b>:SetFollowPosition(<i>boolean</i> FollowPosition)<br>
+<b>Description:</b> Sets the flag to follow the position of the body.
+
+<i>boolean</i> FollowPosition = <b>BodyTransform</b>:GetFollowPosition()<br>
+<b>Description:</b> Gets the flag to follow the position of the body.
+
+<b>BodyTransform</b>:SetFollowRotation(<i>boolean</i> FollowRotation)<br>
+<b>Description:</b> Sets the flag to follow the rotation of the body.
+
+<i>boolean</i> FollowRotation = <b>BodyTransform</b>:GetFollowRotation()<br>
+<b>Description:</b> Gets the flag to follow the rotation of the body.
