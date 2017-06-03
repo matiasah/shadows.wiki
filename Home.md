@@ -38,6 +38,8 @@ end
 #### [[Room]]
 #### [[Shape]]
 #### [[NormalMap]]
+#### [[Transform]]
+#### [[BodyTransform]]
 
 # Demonstrations
 #### [[Love Physics|love.physics Demonstration]]
