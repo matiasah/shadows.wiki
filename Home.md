@@ -15,6 +15,7 @@ Shädows is my dynamic shadows & lights library for löve, it uses the MIT licen
 * Stars (lights unable to cover rooms)
 * Rooms (dark sectors which stars cannot cover)
 * Normal maps
+* Height maps
 
 # Installation
 Just drag the "shadows" folder inside your project folder (notice that the root of this repository is the shadows folder).
