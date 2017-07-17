@@ -42,7 +42,7 @@ end
 3. [[Light]]
 4. [[Room]]
 5. [[Shape]]
-6. [[NormalMap]]
+6. [[NormalShadow]]
 7. [[Transform]]
 8. [[BodyTransform]]
 
