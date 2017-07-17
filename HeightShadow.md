@@ -21,10 +21,10 @@ local newHeightShadow = HeightShadow:new(newBody, newTexture)
 <b>Description:</b> Gets the actual position of the camera on the light world.
 
 [Image](https://www.love2d.org/wiki/Image) Texture = <b>HeightShadow</b>:GetTexture()<br>
-<b>Description:</b> Gets the texture of the heightmap shadow object.
+<b>Description:</b> Gets the texture of the height map shadow object.
 
 <b>HeightShadow</b>:SetTexture([Image](https://www.love2d.org/wiki/Image) Texture)<br>
-<b>Description:</b> Sets the texture of the heightmap shadow object.
+<b>Description:</b> Sets the texture of the height map shadow object.
 
 <b>HeightShadow</b>:Remove()<br>
 <b>Description:</b> Removes the normal map.
