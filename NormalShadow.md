@@ -8,8 +8,9 @@ local NormalShadow = require("shadows.ShadowShapes.NormalShadow")
 <b>Description:</b> Creates a light world.
 ```lua
 local newLightWorld = LightWorld:new()
-locla newBody = Body:new(newLightWorld)
-local newNormalShadow = NormalShadow:new(newBody, love.graphics.newImage("normalTexture.png"))
+local newBody = Body:new(newLightWorld)
+local newTexture = love.graphics.newImage("normalTexture.png")
+local newNormalShadow = NormalShadow:new(newBody, newTexture)
 ```
 
 ## Methods
