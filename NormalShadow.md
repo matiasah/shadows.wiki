@@ -4,11 +4,12 @@
 local NormalShadow = require("shadows.ShadowShapes.NormalShadow")
 ```
 ## Functions
-<b>NormalShadow</b> World = NormalShadow:new([Body] Body, [Image](https://www.love2d.org/wiki/Image) Texture[, <i>number</i> Width, <i>number</i> Height])<br>
+<b>NormalShadow</b> World = NormalShadow:new([[Body]] Body, [Image](https://www.love2d.org/wiki/Image) Texture[, <i>number</i> Width, <i>number</i> Height])<br>
 <b>Description:</b> Creates a light world.
 ```lua
-
-local newNormalShadow = NormalShadow:new()
+local newLightWorld = LightWorld:new()
+locla newBody = Body:new(newLightWorld)
+local newNormalShadow = NormalShadow:new(newBody, love.graphics.newImage("normalTexture.png"))
 ```
 
 ## Methods
