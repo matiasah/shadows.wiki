@@ -20,5 +20,11 @@ local newNormalShadow = NormalShadow:new(newBody, newTexture)
 <i>number</i> x, <i>number</i> y, <i>number</i> z = <b>NormalShadow</b>:GetPosition()<br>
 <b>Description:</b> Gets the actual position of the camera on the light world.
 
+[Image](https://www.love2d.org/wiki/Image) Texture = <b>NormalShadow</b>:GetTexture()<br>
+<b>Description:</b> Gets the texture of the normal map shadow object.
+
+<b>NormalShadow</b>:SetTexture([Image](https://www.love2d.org/wiki/Image) Texture)<br>
+<b>Description:</b> Sets the texture of the normal map shadow object.
+
 <b>NormalShadow</b>:Remove()<br>
 <b>Description:</b> Removes the normal map.
