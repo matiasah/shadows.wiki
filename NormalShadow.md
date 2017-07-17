@@ -5,7 +5,7 @@ local NormalShadow = require("shadows.ShadowShapes.NormalShadow")
 ```
 ## Functions
 <b>NormalShadow</b> World = NormalShadow:new([[Body]] Body, [Image](https://www.love2d.org/wiki/Image) Texture[, <i>number</i> Width, <i>number</i> Height])<br>
-<b>Description:</b> Creates a light world.
+<b>Description:</b> Creates a normal map shadow object.
 ```lua
 local newLightWorld = LightWorld:new()
 local newBody = Body:new(newLightWorld)
