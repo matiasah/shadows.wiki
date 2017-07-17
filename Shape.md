@@ -6,10 +6,10 @@ local PolygonShadow = require("shadows.ShadowShapes.PolygonShadow")
 ```
 
 ## Functions
-<b>CircleShadow</b> = CircleShadow:new(<b>Body</b> Body, <i>number</i> x, <i>number</i> y, <i>number</i> Radius)<br>
+<b>CircleShadow</b> circleShadow = CircleShadow:new(<b>Body</b> Body, <i>number</i> x, <i>number</i> y, <i>number</i> Radius)<br>
 <b>Description:</b> Creates a circle shape.
 
-<b>PolygonShadow</b> = PolygonShadow:new(<b>Body</b> Body, ...)<br>
+<b>PolygonShadow</b> polygonShadow = PolygonShadow:new(<b>Body</b> Body, ...)<br>
 <b>Description:</b> Creates a polygon shape.
 ```lua
 local newWorld = World:new()
