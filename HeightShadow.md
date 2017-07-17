@@ -26,5 +26,8 @@ local newHeightShadow = HeightShadow:new(newBody, newTexture)
 <b>HeightShadow</b>:SetTexture([Image](https://www.love2d.org/wiki/Image) Texture)<br>
 <b>Description:</b> Sets the texture of the height map shadow object.
 
+<b>table</b> vertices = <b>HeightShadow</b>:GetVertices()<br>
+<b>Description:</b> Gets the vertices of the height map.
+
 <b>HeightShadow</b>:Remove()<br>
 <b>Description:</b> Removes the normal map.
