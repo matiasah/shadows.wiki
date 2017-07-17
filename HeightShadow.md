@@ -5,7 +5,7 @@ local HeightShadow = require("shadows.ShadowShapes.HeightShadow")
 ```
 ## Functions
 <b>HeightShadow</b> World = HeightShadow:new([[Body]] Body, [Image](https://www.love2d.org/wiki/Image) Texture)<br>
-<b>Description:</b> Creates a heightmap shadow.
+<b>Description:</b> Creates a height map shadow object.
 ```lua
 local newLightWorld = LightWorld:new()
 local newBody = Body:new(newLightWorld)
