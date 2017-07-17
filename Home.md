@@ -6,6 +6,7 @@ Shädows is my dynamic shadows & lights library for löve, it uses the MIT licen
 ![](http://i.imgur.com/XEgzypQ.png)
 ![](http://i.imgur.com/oA9Z7ir.png)
 ![](http://i.imgur.com/DFVbanK.png)
+![](http://i.imgur.com/O3Jz89u.png)
 
 # Features
 * Using canvases to optimize the drawing process
