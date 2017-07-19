@@ -43,8 +43,10 @@ end
 4. [[Room]]
 5. [[Shape]]
 6. [[NormalShadow]]
-7. [[Transform]]
-8. [[BodyTransform]]
+7. [[HeightShadow]]
+8. [[ImageShadow]]
+9. [[Transform]]
+10. [[BodyTransform]]
 
 # Demonstrations
 1. The DEMO.love file
