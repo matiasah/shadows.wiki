@@ -5,7 +5,7 @@ local ImageShadow = require("shadows.ShadowShapes.ImageShadow")
 ```
 ## Functions
 <b>ImageShadow</b> imageShadow = ImageShadow:new([[Body]] Body, [Image](https://www.love2d.org/wiki/Image) Texture[, <i>number</i> Width, <i>number</i> Height])<br>
-<b>Description:</b> Creates a image shadow object.
+<b>Description:</b> Creates a image shadow object. The lighter a pixel is, the darker the shadow is.
 ```lua
 local newLightWorld = LightWorld:new()
 local newBody = Body:new(newLightWorld)
