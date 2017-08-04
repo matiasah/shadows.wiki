@@ -1,4 +1,4 @@
-# The 'Shape' Object
+# The 'Shadow' Object
 ## Importing
 ```lua
 local CircleShadow = require("shadows.ShadowShapes.CircleShadow")
