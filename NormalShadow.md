@@ -1,4 +1,5 @@
 # NormalShadow
+![](https://camo.githubusercontent.com/2561c23ccadec1913f884311b6c02a3e3b13df48/687474703a2f2f692e696d6775722e636f6d2f44465662616e4b2e706e67)
 ## Importing
 ```lua
 local NormalShadow = require("shadows.ShadowShapes.NormalShadow")
