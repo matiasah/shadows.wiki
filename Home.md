@@ -28,7 +28,7 @@ local LightWorld = require("shadows.LightWorld")
 local newLightWorld = LightWorld:new()
 
 function love.draw()
-	newLightWorld:Draw(0, 0)
+	newLightWorld:Draw()
 end
 
 function love.update()
