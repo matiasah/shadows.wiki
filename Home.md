@@ -41,7 +41,7 @@ end
 2. [[Body]]
 3. [[Light]]
 4. [[Room]]
-5. [[Shape]]
+5. [[Shadow]]
 6. [[NormalShadow]]
 7. [[HeightShadow]]
 8. [[ImageShadow]]
