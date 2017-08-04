@@ -1,4 +1,5 @@
 # ImageShadow
+![](http://i.imgur.com/yh5PXOh.png)
 ## Importing
 ```lua
 local ImageShadow = require("shadows.ShadowShapes.ImageShadow")
