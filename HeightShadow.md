@@ -1,5 +1,6 @@
 # HeightShadow
 ![](https://camo.githubusercontent.com/0edfd0832e04834d21236be39b307b5f3827868e/687474703a2f2f692e696d6775722e636f6d2f4f334a7a3839752e706e67)
+![](https://i.imgur.com/rQiGErw.png)
 ## Importing
 ```lua
 local HeightShadow = require("shadows.ShadowShapes.HeightShadow")
