@@ -1,4 +1,5 @@
 # The 'Light' Object
+![](https://i.imgur.com/PWaQOkK.png)
 ## Importing
 ```lua
 local Light = require("shadows.Light")
