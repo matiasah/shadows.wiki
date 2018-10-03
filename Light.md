@@ -1,11 +1,5 @@
 # The 'Light' Object
 ![](https://i.imgur.com/PWaQOkK.png)
-## Importing
-```lua
-local Light = require("shadows.Light")
-local Star = require("shadows.Star")
-```
-
 * Lights and stars use two canvases, one that contains all the shadows and another that contains the final generated light texture.
 * The width and height of the light's canvases are two times the radius.
 * The size of the star's canvases are the size of the graphics.
@@ -13,6 +7,12 @@ local Star = require("shadows.Star")
 * Using high radius on normal lights with shaders activated produces bad performance due to the size of the canvases.
 * Using high radius on stars with shaders activated has a static performance per star, since the radius does not affect the size of the canvases.
 * Lights can illuminate rooms, stars cannot illuminate rooms.
+
+## Importing
+```lua
+local Light = require("shadows.Light")
+local Star = require("shadows.Star")
+```
 
 ## Functions
 Light = <b>Light</b>:new([LightWorld](https://github.com/matiasah/shadows/wiki/LightWorld) World, <i>number</i> Radius)<br>
