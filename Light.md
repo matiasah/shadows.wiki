@@ -1,5 +1,7 @@
 # The 'Light' Object
 ![](https://i.imgur.com/PWaQOkK.png)
+
+## Considerations
 * Lights and stars use two canvases, one that contains all the shadows and another that contains the final generated light texture.
 * The width and height of the light's canvases are two times the radius.
 * The size of the star's canvases are the size of the graphics.
