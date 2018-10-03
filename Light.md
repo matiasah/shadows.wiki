@@ -9,6 +9,7 @@ local Star = require("shadows.Star")
 * Lights use two canvases, one that contains all the shadows and another that contains the final generated light texture.
 * The width and height of the canvases are two times the radius.
 * Canvases use shaders for soft shadow effects, using high light radius with the shaders activated produces bad performance due to the size of the canvases.
+* Lights can illuminate rooms.
 
 ## Functions
 Light = <b>Light</b>:new([LightWorld](https://github.com/matiasah/shadows/wiki/LightWorld) World, <i>number</i> Radius)<br>
