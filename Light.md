@@ -9,6 +9,7 @@
 * Using high radius on normal lights with shaders activated produces bad performance due to the size of the light's canvases.
 * Using high radius on stars with shaders activated has a static performance per star, since the radius does not affect the size of the star's canvases.
 * Lights can illuminate rooms, stars cannot illuminate rooms.
+* Lights have a softness shader that is applied to every particular light, this costs a lot of performance, and can be disabled by setting the Light.Blur attribute to false.
 
 ## Importing
 ```lua
