@@ -38,7 +38,7 @@ newBody2 = Body:new(newLightWorld)
 newBody2:SetPosition(350, 350)
 
 -- Add a polygon shape to the second body
-PolygonShape:new(newBody2, -20, -20, 20, -20, 20, 20, -20, 20)
+PolygonShadow:new(newBody2, -20, -20, 20, -20, 20, 20, -20, 20)
 
 function love.draw()
 	-- Clear the screen
