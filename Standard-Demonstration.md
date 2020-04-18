@@ -59,7 +59,7 @@ end
 
 function love.mousepressed()
 	-- Create a new light with radius 300
-	newLight = Light:new(LightWorld, 300)
+	newLight = Light:new(newLightWorld, 300)
 
 	-- Set the light's color randomly
 	newLight:SetColor(math.random(0, 255), math.random(0, 255), math.random(0, 255), math.random(0, 255))
